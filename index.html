@@ -1,73 +1,101 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Hassan Yunusa - Portfolio</title>
+<title>Hassan Yunusa - Web Developer in Benin City</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-body{margin:0;font-family:Arial;background:#0f172a;color:white;text-align:center}
-body.light{background:#f1f5f9;color:#0f172a}
-.hero{padding:60px 20px;background:linear-gradient(135deg,#2563eb,#0f172a)}
-.hero h1{font-size:38px;margin:10px 0}
-.hero p{color:#e0e7ff;font-size:18px}
-.hero img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid white}
-.btn{display:inline-block;background:white;color:#2563eb;padding:12px 22px;border-radius:25px;text-decoration:none;font-weight:bold;margin:5px;border:none;cursor:pointer}
-.btn-green{background:#25D366;color:white}
-.btn-dark{background:#0f172a;color:white;border:1px solid white}
-.section{padding:40px 20px;max-width:700px;margin:auto;text-align:left}
-.card{background:#1e293b;padding:20px;border-radius:15px;margin:15px 0}
-body.light .card{background:white;color:#0f172a}
-.card h3{margin:0 0 10px 0;color:#60a5fa}
-.card img{width:100%;border-radius:10px;margin-bottom:10px}
-.skill{display:inline-block;background:#334155;padding:8px 15px;border-radius:20px;margin:5px}
-input,textarea{width:100%;padding:14px;margin:8px 0;border-radius:10px;border:none;box-sizing:border-box;font-size:16px}
-footer{padding:20px;color:#94a3b8}
-a{color:#60a5fa}
+body{margin:0;font-family:Arial;background:#f8fafc;color:#0f172a;text-align:center}
+.hero{background:#0f172a;color:white;padding:60px 20px}
+.hero h1{font-size:38px;margin:0}
+.hero p{color:#cbd5e1;font-size:18px}
+.btn{display:inline-block;background:#25D366;color:white;padding:14px 28px;border-radius:25px;text-decoration:none;font-weight:bold;margin:5px}
+.btn-blue{background:#2563eb}
+.btn-green{background:#25D366}
+.section{padding:30px 15px;max-width:800px;margin:auto}
+.card{background:white;border-radius:15px;padding:20px;margin:20px 0;text-align:left;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+.card img{width:100%;border-radius:10px}
+.card h3{margin:15px 0 5px 0}
+.card p{color:#475569}
+.price{color:#16a34a;font-weight:bold;font-size:20px}
+.services{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.service{background:white;padding:15px 20px;border-radius:15px;box-shadow:0 2px 8px rgba(0,0,0,0.08);font-weight:bold}
+footer{background:#0f172a;color:white;padding:25px}
 </style>
 </head>
 <body>
+
 <div class="hero">
-<img src="IMG_hassan.jpg">
-<h1>Hi, I'm Hassan Yunusa</h1>
-<p>Web Developer | Learning & Building Cool Websites</p>
-<a class="btn" href="#projects">View My Work</a>
-<a class="btn btn-green" href="https://wa.me/2349165905386">WhatsApp Me</a><br><br>
-<button class="btn btn-dark" onclick="toggleMode()">🌙 / ☀️ Change Mode</button>
+<img src="https://via.placeholder.com/120" style="width:120px;height:120px;border-radius:50%;border:4px solid white;object-fit:cover">
+<h1>Hassan Yunusa</h1>
+<p>Web Developer in Benin City, Edo State</p>
+<p>I build fast, beautiful websites for businesses that bring customers from WhatsApp & Google.</p>
+<a class="btn" href="https://wa.me/2349165905386?text=Hello%20Hassan,%20I%20want%20a%20website">Chat Me on WhatsApp</a>
+<a class="btn btn-blue" href="#projects">See My Work</a>
 </div>
+
 <div class="section">
-<h2>About Me</h2>
-<p>I'm Hassan Yunusa from Nigeria. I build clean, fast and beautiful websites. I'm currently learning and building projects to grow my skills.</p>
-<h2>My Skills</h2>
-<div><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">GitHub</span><span class="skill">Web Design</span></div>
+<h2>What I Do</h2>
+<div class="services">
+<div class="service">💈 Business Website - ₦25,000</div>
+<div class="service">🍲 Restaurant / Order Website - ₦50,000</div>
+<div class="service">🩹 Landing Page - ₦15,000</div>
+<div class="service">🌍 Domain + Setup - ₦8,000</div>
 </div>
+</div>
+
 <div class="section" id="projects">
-<h2>My Projects</h2>
-<div class="card"><img src="project1.jpg"><h3>My Portfolio Website</h3><p>My personal portfolio built with HTML & CSS and hosted on GitHub Pages.</p><p><b>Status:</b> ✅ Live</p></div>
-<div class="card"><img src="project2.jpg"><h3>Business Website - Barbershop</h3><p>Clean website for barbershop to show services and let customers book on WhatsApp.</p><p><b>Status:</b> ✅ Live</p><a class="btn btn-green" href="https://hassanyunusa700-dotcom.github.io/barbershop-website/" target="_blank">View Live Site</a></div>
-<div class="card"><img src="project3.jpg"><h3>Landing Page - First Aid</h3><p>A modern landing page that loads fast on phone and looks great. Learn First Aid, Save A Life.</p><p><b>Status:</b> ✅ Live</p><a class="btn btn-green" href="https://hassanyunusa700-dotcom.github.io/first-aid-landing/" target="_blank">View Live Site</a></div>
+<h2>My Projects - Live Sites</h2>
+
+<div class="card">
+<img src="project1.jpg">
+<h3>💈 Barbershop Website</h3>
+<p>Barbershop in Benin City. Customers can see styles, prices, book appointment and find shop on map.</p>
+<p><b>Status:</b> ✅ Live</p>
+<a class="btn btn-green" href="https://hassanyunusa700-dotcom.github.io/barbershop-website/" target="_blank">View Live Site</a>
 </div>
+
+<div class="card">
+<img src="project2.jpg">
+<h3>🩹 First Aid Training Landing Page</h3>
+<p>Landing page for First Aid training. People can register and contact trainer on WhatsApp in one click.</p>
+<p><b>Status:</b> ✅ Live</p>
+<a class="btn btn-green" href="https://hassanyunusa700-dotcom.github.io/first-aid-website/" target="_blank">View Live Site</a>
+</div>
+
+<div class="card">
+<img src="project3.jpg">
+<h3>🍲 Restaurant Website - Mama's Kitchen</h3>
+<p>Customers can view menu, order food and send order straight to WhatsApp. With Google Map to find shop.</p>
+<p><b>Status:</b> ✅ Live</p>
+<a class="btn btn-green" href="https://hassanyunusa700-dotcom.github.io/restaurant-website/" target="_blank">View Live Site</a>
+</div>
+
+<div class="card">
+<img src="project4.jpg">
+<h3>🌐 My Portfolio</h3>
+<p>This is my own portfolio. You are seeing it now.</p>
+<p><b>Status:</b> ✅ Live</p>
+</div>
+
+</div>
+
 <div class="section">
-<h2>Send Me a Message</h2>
-<input type="text" id="name" placeholder="Your Name">
-<textarea id="msg" rows="4" placeholder="Your Message"></textarea>
-<button class="btn btn-green" onclick="sendWhatsApp()" style="width:100%">Send on WhatsApp</button>
+<h2>How To Order</h2>
+<div class="card">
+<p><b>Step 1:</b> Chat me on WhatsApp</p>
+<p><b>Step 2:</b> Pay ₦10,000 deposit to start</p>
+<p><b>Bank:</b> Opay</p>
+<p><b>Name:</b> Hassan Yunusa</p>
+<p><b>Number:</b> 9165905386</p>
+<p><b>Step 3:</b> Your site ready in 3 days. You pay balance after you like am.</p>
+<a class="btn" href="https://wa.me/2349165905386?text=Hello%20Hassan,%20I%20want%20a%20website">Start Your Project Now</a>
 </div>
-<div class="section">
-<h2>Contact Me</h2>
-<p>Email: <a href="mailto:hassanyunusa700@gmail.com">hassanyunusa700@gmail.com</a></p>
-<p>GitHub: <a href="https://github.com/hassanyunusa700-dotcom">hassanyunusa700-dotcom</a></p>
-<p>WhatsApp: <a href="https://wa.me/2349165905386">+234 916 590 5386</a></p>
-<p>Instagram: <a href="https://www.instagram.com/hassy3223">instagram.com/hassy3223</a></p>
 </div>
-<footer>© 2026 Hassan Yunusa. Built with ❤️</footer>
-<script>
-function toggleMode(){document.body.classList.toggle('light')}
-function sendWhatsApp(){
-var name=document.getElementById('name').value;
-var msg=document.getElementById('msg').value;
-if(!name || !msg){alert('Please type your name and message');return;}
-var text="Hello Hassan, my name is "+name+". "+msg;
-window.open("https://wa.me/2349165905386?text="+encodeURIComponent(text),'_blank');
-}
-</script>
+
+<footer>
+<p>© 2026 Hassan Yunusa | Benin City, Edo State</p>
+<p>WhatsApp: 0916 590 5386 | Email: hassanyunusa700@gmail.com</p>
+</footer>
+
 </body>
-</html>
+  </html>
